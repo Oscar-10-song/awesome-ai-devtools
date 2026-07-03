@@ -401,6 +401,7 @@ Tools for tracing, monitoring, and debugging agent or LLM application behavior.
 | [Weights & Biases Weave](https://wandb.ai) | Framework and UI for debugging, tracing, and monitoring LLM applications with W&B observability. | API · Web · Hybrid | [Website](https://wandb.ai) / [Docs](https://docs.wandb.ai/guides/weave) / [Repo](https://github.com/wandb/weave) |
 | [WhyLabs OpenLLMTelemetry](https://whylabs.ai) | Python library that instruments LLM calls and sends OpenTelemetry traces and safeguards data to WhyLabs. | API · Local | [Website](https://whylabs.ai) / [Docs](https://docs.whylabs.ai/docs/openllmtelemetry) / [Repo](https://github.com/whylabs/openllmtelemetry) |
 | [Zenity AI Observability Platform](https://zenity.io/platform/ai-observability) | Security-focused AI observability platform for discovering and monitoring agents across SaaS, endpoints, and environments. | API · Web · Hosted | [Website](https://zenity.io/platform/ai-observability) |
+| [AI Model Cost Calculator](https://opcmake.com) | Compare LLM API costs across 20 models with prompt caching and batch processing. | Web · Free | [Website](https://opcmake.com) |
 
 ### Agent evals
 
